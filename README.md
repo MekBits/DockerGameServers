@@ -96,4 +96,4 @@ via SteamCMD under your own Steam licence terms. Provided as-is.
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE).
+Licensed under the [GNU Affero General Public License v3.0](LICENSE).
